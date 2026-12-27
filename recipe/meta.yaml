@@ -3,7 +3,7 @@
 
 package:
   name: r-iccbeta
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9d866aec0a5ddea068610ba8a3af444482d2801143cfbd82770155137606e12b
 
 build:
-  number: 0
+  number: 1
 
   rpaths:
     - lib/R/lib/
